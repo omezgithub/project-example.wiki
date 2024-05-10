@@ -1,1 +1,1 @@
-this is another page to test linking to this page from the Home page 
+this is another page to test linking to this page from the [home](https://github.com/omezgithub/project-example/wiki) page 
